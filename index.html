@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <input type="text" id="busca" placeholder="pesquisar por título"
+        onkeyup="pesquisarTarefas()">
+    </header>
+
+    <main >
+        <section id="tarefas">
+            <h2>Tarefas <button onclick="abrirModal()">Nova tarefa</button></h2>
+            <!-- <h6>Nenhuma tarefa registrada</h6> -->
+             <ul id="lista">
+                
+             </ul>
+        </section>
+
+        <section id="overlay" onclick="fecharModal()">
+        </section>
+
+        <div class="modal" id="criarTarefa">
+            <form onsubmit="novaTarefa()">
+                <h3>Criar tarefa<i class="bx bx-x" size="md" onclick="fecharModal()"></i></h3>
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" required>
+                <label for="descricao">Descrição</label>
+                <textarea id="descricao"></textarea required>
+                <button>Criar</button>
+            </form>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
